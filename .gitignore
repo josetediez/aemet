@@ -1,0 +1,5 @@
+# Archivo: .gitignore
+# ... (otras reglas)
+
+# Archivo que contiene la API Key y otras credenciales
+api.txt
